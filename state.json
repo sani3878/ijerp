@@ -1,7 +1,7 @@
 {
-  "scheduler": true,
-  "run_now": true,
-  "app": true,
+  "scheduler": True,
+  "run_now": True,
+  "app": True,
   "super_admin_email": "sani3878@yahoo.com",
   "super_admin_pwd": "Just3878"
 }
